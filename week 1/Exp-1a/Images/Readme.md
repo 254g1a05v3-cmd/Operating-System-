@@ -7,7 +7,7 @@ To practice basic UNIX
  
 # 1.Display current system date and time
 # Output:Date - copy.png
-![output](Images/date.png)
+![output](<date - Copy.png>)
 
 # 2.Display only date
 # Output:date only.png
