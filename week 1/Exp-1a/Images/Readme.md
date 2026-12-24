@@ -6,37 +6,37 @@ To practice basic UNIX
 ##1.GENERAL COMMANDS
  
 # 1.Display current system date and time
-# Output:Date - copy.png
+# Output:date - copy.png
 ![output](<date - Copy.png>)
 
 # 2.Display only date
 # Output:date only.png
-![output](Images/dateonly.png)
+![output](<date only.png>)
 
 # 3.Display only time
 # Output:Date t.png
-![output](Images/time.png)
+![output](<Date t.png>)
 
 # 4.Display year only
 # Output:date y.png
-![output](Images/yearonly.png)
+![output](<date y.png>)
 
 # 5.Display hour only
 # Output:date h.png
-![output](Images/hour.png)
+![output](<date h.png>)
 
 # 6.Display calendar of the current month
 # Output:cal.png
-![output](Images/cal.png)
+![output](<cal.png>)
 
 # 7.Display calender for all months of specified year
 # Output:cal y.png
-![output](Images/cal2026.png)
-![output](Images/cal2026-2.png)
+![output](<cal y.png>)
+
 
 # 8.Display calendar of a specific month and year
 # Output:cal m y.png
-![output](Images/calmonthyear.png)
+![output](<cal m y.png>)
 
 # 9. Display all logged-in users who
 # Output:who.png
