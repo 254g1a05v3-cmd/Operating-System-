@@ -50,7 +50,7 @@ Execution
 gcc cp.c -o cp
 ./cp
 OUTPUT
-![output](<images/cp.png>)
+![output](cp.png)
 
 2.LS COMMAND
 source code(ls.c)
