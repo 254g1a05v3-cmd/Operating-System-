@@ -1,6 +1,7 @@
 EXPERIMENT 1b :SIMULATE UNIX COMMANDS 
 AIM
 To stimulate UNIX commands like cp,ls,grep,touch and cat using C programming.
+
 1.CP COMMAND 
 source code(cp.c)
 #include <stdio.h>
@@ -49,7 +50,7 @@ Execution
 gcc cp.c -o cp
 ./cp
 OUTPUT
-![output](cp.png)
+![output](<images/cp.png>)
 
 2.LS COMMAND
 source code(ls.c)
