@@ -49,7 +49,7 @@ Execution
 gcc cp.c -o cp
 ./cp
 OUTPUT
-![output](cp..png)
+![output](cp.png)
 
 2.LS COMMAND
 source code(ls.c)
@@ -84,7 +84,7 @@ Execution
 gcc ls.c -o ls
 ./ls
 OUTPUT
-![output](ls..png)
+![output](ls.png)
 
 3.GREP COMMAND
 source code(grep.c)
@@ -127,7 +127,7 @@ Execution
 gcc grep.c -o grep
 ./grep
 OUTPUT
-![output](grep..png)
+![output](grep.png)
 4.TOUCH COMMAND
 source code(touch.c)
 #include <stdio.h>
@@ -158,7 +158,7 @@ Execution
 gcc touch.c -o touch
 ./touch
 OUTPUT
-![output](touch..png)
+![output](touch.png)
 5.CAT COMMAND
 source code(cat.c)
 #include <stdio.h>
@@ -195,6 +195,6 @@ Execution
 gcc cat.c -o cat
 ./cat
 OUTPUT
-![output](cat..png)
+![output](cat.png)
 RESULT 
 Thus,the UNIX commands cp,ls,grep,touch and cat were successfully  simulated using C programming.
